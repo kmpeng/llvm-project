@@ -625,12 +625,11 @@ def hlsl_ddx : HLSLOneArgDetail<"ddx", "ddx_impl"> {
 \fn T ddx(T x)
 \brief Computes the partial derivative of the specified value with regard to
 the screen-space x-coordinate.
-\param x [in] The floating-point scalar or vector to process.
+\param x [in] The floating-point scalar, vector, or matrix to process.
 }];
   let ParamNames = ["input"];
   let VaryingTypes = [HalfTy, FloatTy];
   let VaryingLongVector = 1;
-  let VaryingMatDims = [];
 }
 
 // Computes a low precision partial derivative with respect to the screen-space
@@ -643,12 +642,11 @@ def hlsl_ddx_coarse : HLSLOneArgBuiltin<"ddx_coarse",
 screen-space x-coordinate.
 \param value The input value.
 
-The return value is a floating point scalar or vector containing the low
+The return value is a floating point scalar, vector, or matrix containing the low
 prevision partial derivative of the input value.
 }];
   let VaryingTypes = [HalfTy, FloatTy];
   let VaryingLongVector = 1;
-  let VaryingMatDims = [];
 }
 
 // Computes a high precision partial derivative with respect to the screen-space
@@ -661,12 +659,11 @@ def hlsl_ddx_fine : HLSLOneArgBuiltin<"ddx_fine",
 screen-space x-coordinate.
 \param value The input value.
 
-The return value is a floating point scalar or vector containing the high
+The return value is a floating point scalar, vector, or matrix containing the high
 prevision partial derivative of the input value.
 }];
   let VaryingTypes = [HalfTy, FloatTy];
   let VaryingLongVector = 1;
-  let VaryingMatDims = [];
 }
 
 // Computes the partial derivative with regard to the y screen space coordinate.
@@ -675,12 +672,11 @@ def hlsl_ddy : HLSLOneArgDetail<"ddy", "ddy_impl"> {
 \fn T ddy(T x)
 \brief Computes the partial derivative of the specified value with regard to
 the screen-space y-coordinate.
-\param x [in] The floating-point scalar or vector to process.
+\param x [in] The floating-point scalar, vector, or matrix to process.
 }];
   let ParamNames = ["input"];
   let VaryingTypes = [HalfTy, FloatTy];
   let VaryingLongVector = 1;
-  let VaryingMatDims = [];
 }
 
 // Computes a low precision partial derivative with respect to the screen-space
@@ -693,12 +689,11 @@ def hlsl_ddy_coarse : HLSLOneArgBuiltin<"ddy_coarse",
 screen-space y-coordinate.
 \param value The input value.
 
-The return value is a floating point scalar or vector containing the low
+The return value is a floating point scalar, vector, or matrix containing the low
 prevision partial derivative of the input value.
 }];
   let VaryingTypes = [HalfTy, FloatTy];
   let VaryingLongVector = 1;
-  let VaryingMatDims = [];
 }
 
 // Computes a high precision partial derivative with respect to the screen-space
@@ -711,12 +706,11 @@ def hlsl_ddy_fine : HLSLOneArgBuiltin<"ddy_fine",
 screen-space y-coordinate.
 \param value The input value.
 
-The return value is a floating point scalar or vector containing the high
+The return value is a floating point scalar, vector, or matrix containing the high
 prevision partial derivative of the input value.
 }];
   let VaryingTypes = [HalfTy, FloatTy];
   let VaryingLongVector = 1;
-  let VaryingMatDims = [];
 }
 
 // Converts the specified value from radians to degrees.
